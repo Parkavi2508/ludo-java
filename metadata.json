@@ -1,0 +1,6 @@
+
+{
+  "name": "Ludo AI Master",
+  "description": "A high-fidelity Ludo game featuring a Gemini-powered AI opponent that makes strategic moves and provides real-time game commentary.",
+  "requestFramePermissions": []
+}
